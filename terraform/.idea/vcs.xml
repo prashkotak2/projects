@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/aws-infra" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/aws-terraform" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/aws-terraform-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/copy of aws-terraform/aws-terraform-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lenovo-terraform" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/newtera-viva" vcs="Git" />
+  </component>
+</project>
